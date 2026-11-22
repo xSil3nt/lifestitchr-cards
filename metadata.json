@@ -692,7 +692,7 @@
       "keywords": [
         "Sidewinder"
       ],
-      "abilityText": "Sidewinder:\nWhen I attack normally, I attack either the opposing lane to my left or my right.\n\nWhen I attack, draw a card, then bury a creation from your hand or turn a card from your hand to dust.",
+      "abilityText": "Sidewinder:\nWhen I attack normally, I attack either the opposing lane to my left or my right. I can attack while in a support lane and I can only attack frontline lanes.\n\nWhen I attack normally, draw a card, then bury a creation from your hand or turn a card from your hand to dust.",
       "might": 3,
       "vigor": 4,
       "artist": null,
@@ -835,8 +835,8 @@
       ],
       "keywords": [],
       "abilityText": "As I enter, grant me all abilities, traits, might, and vigor of one of your dusted creations without Sui Generis.",
-      "might": 1,
-      "vigor": 1,
+      "might": -2,
+      "vigor": -2,
       "artist": null,
       "path": "Blood/Augur of Envy.png"
     },
@@ -3391,7 +3391,7 @@
         "Meticulous"
       ],
       "keywords": [],
-      "abilityText": "Choose two creations owned by different lifestitchers. Those creations attack each other. While you have 5 life or less, your creation gets Vampiric for that attack.",
+      "abilityText": "Choose two creations owned by different lifestitchers, then start an additional combat phase, except only the chosen creations attack each other's lanes. If you have 5 life or less, your creation gets Vampiric for that combat.",
       "might": null,
       "vigor": null,
       "artist": null,
