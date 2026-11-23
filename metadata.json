@@ -2736,7 +2736,6 @@
       },
       "subtypes": [
         "Stranger",
-        "&",
         "Reptilian",
         "Beast"
       ],
@@ -3010,7 +3009,6 @@
       "subtypes": [
         "Humanoid",
         "Stranger",
-        "&",
         "Fiend"
       ],
       "keywords": [
