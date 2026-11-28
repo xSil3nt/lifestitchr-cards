@@ -1423,7 +1423,7 @@
       ],
       "cost": {
         "Brain": 2,
-        "Blood": 3
+        "Blood": 1
       },
       "subtypes": [
         "Stranger",
@@ -1432,8 +1432,8 @@
       "keywords": [
         "Neurotic Strength"
       ],
-      "abilityText": "Neurotic Strength:\nI get +1 might for every 4 of your nontoken dusted cards.\n\n[Turn a card from your hand to dust]: Swap my might and vigor until round end. This is a quick ability. Use only once each round.",
-      "might": 2,
+      "abilityText": "Neurotic Strength:\nI get +1 might for every 4 of your nontoken dusted cards.\n\nWhile you have 15 or fewer dusted cards, I cost <blood>2 more.",
+      "might": 0,
       "vigor": 3,
       "artist": "eg",
       "path": "Brain/The Amygdala.png"
@@ -2362,8 +2362,8 @@
         "Aberrant Strength"
       ],
       "abilityText": "Aberrant Strength: I get +1 might for every 2 cards on all fields and in all graves.",
-      "might": 1,
-      "vigor": 4,
+      "might": 0,
+      "vigor": 3,
       "artist": "greed",
       "path": "Eye/The Myriad.png"
     },
@@ -2434,10 +2434,8 @@
         "Feline",
         "Distortion"
       ],
-      "keywords": [
-        "Soaring"
-      ],
-      "abilityText": "Soaring:\nWhen I attack normally, [halve my might rounded down until round end], and I deal that much damage directly to the defending lifestitcher.\n\nAt round start, if I'm in a support lane, add <eye> for each trait I have.",
+      "keywords": [],
+      "abilityText": "At round start, if I'm in a support lane, add <eye> for each trait I have. This ability counts as a trait.",
       "might": 0,
       "vigor": 1,
       "artist": null,
@@ -3040,7 +3038,7 @@
         "Quick"
       ],
       "keywords": [],
-      "abilityText": "Trigger one of your plotted cards. (You may activate its effects as though its condition was fulfilled.)\nAdd <brain><soul>.",
+      "abilityText": "Look at the top four cards of your deck and plot one of them. It has \"At round start, [pay my cost reduced by <brain><soul>], and play me.",
       "might": null,
       "vigor": null,
       "artist": null,
