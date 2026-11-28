@@ -1213,7 +1213,7 @@
         "Beast"
       ],
       "keywords": [],
-      "abilityText": "When I attack, you heal 2.",
+      "abilityText": "When I attack, you heal 1.",
       "might": 1,
       "vigor": 3,
       "artist": null,
