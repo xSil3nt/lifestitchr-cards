@@ -3038,7 +3038,7 @@
         "Quick"
       ],
       "keywords": [],
-      "abilityText": "Look at the top four cards of your deck and plot one of them. It has \"At round start, [pay my cost reduced by <brain><soul>], and play me.",
+      "abilityText": "Look at the top four cards of your deck and plot one of them. It has \"At round start, [pay my cost reduced by <brain><soul>], and play me.\" Put the rest back on top in that order.",
       "might": null,
       "vigor": null,
       "artist": null,
