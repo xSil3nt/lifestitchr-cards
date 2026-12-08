@@ -1142,7 +1142,7 @@
       "abilityText": "Shifty:\nAt the start of combat, you may move me by 1 lane in either direction.\n\nWhen a scheme or ability would choose another creation, that scheme or ability instead chooses me.",
       "might": 1,
       "vigor": 3,
-      "artist": null,
+      "artist": "DISCLAiR",
       "path": "Heart/The Hunted.png"
     },
     {
