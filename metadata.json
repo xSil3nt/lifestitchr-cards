@@ -4031,10 +4031,10 @@
         "Neurotic Strength",
         "Sui Generis"
       ],
-      "abilityText": "Neurotic Strength:\nI get +1 might for every 4 of your nontoken dusted cards.\n\nSui Generis:\nWhen I enter, reveal your deck, turn all of your cards with the same name as me to dust, then shuffle.\n\nI can only be played to support lanes.\n[Turn a card from your hand to dust]: Choose a dusted scheme. If that scheme's cost is less than or equal to my might, play that scheme without paying its cost. Use only once each round.",
+      "abilityText": "Sui Generis:\nWhen I enter, reveal your deck, turn all of your cards with the same name as me to dust, then shuffle.\n\nI can only be played to support lanes.\n[Turn a card from your hand to dust]: Choose a dusted scheme. If that scheme's cost is less than or equal to my might, play that scheme without paying its cost. Use only once each round.",
       "might": 0,
       "vigor": 4,
-      "artist": null,
+      "artist": "zeekubeeku",
       "path": "Multi/Archseer Ethera.png"
     },
     {
