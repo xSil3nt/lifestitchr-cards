@@ -2859,9 +2859,9 @@
         "Beast"
       ],
       "keywords": [],
-      "abilityText": "Your creations attack last in combat. (Including myself.)\nWhen one of your creations is dealt damage, you may have its base might become equal to its vigor until round end.",
+      "abilityText": "Your creations may attack last in combat. (Including myself.)\nWhen one of your creations is dealt damage, you may have its base might become equal to its vigor until round end.",
       "might": 0,
-      "vigor": 3,
+      "vigor": 4,
       "artist": null,
       "path": "Multi/Vitaleum Phalanx.png"
     },
@@ -3897,8 +3897,8 @@
       ],
       "keywords": [],
       "abilityText": "When I enter, grant a chosen creation Frozen. Its cost becomes <blood>2 until it loses Frozen. (Creations with Frozen have no other abilities, traits, nor might, and have \"[Turn a card from your hand to dust and pay my cost]: Permanently remove Frozen from me.\")",
-      "might": 1,
-      "vigor": 2,
+      "might": 0,
+      "vigor": 4,
       "artist": null,
       "path": "Multi/Herald of Frost.png"
     },
