@@ -3786,9 +3786,9 @@
       "keywords": [
         "Unite"
       ],
-      "abilityText": "Unite:\nYour creations to my left and right are in a band with me. When a creation in the band would take damage from normal attacks, you may distribute it among all of its bandmates.\n\nAt the start of combat, if I'm in the cntre lane, create a Hand token with 1 might, 1 vigor, and Unite. It has \"The opposing creation is in a band with me.\" (You distribute the damage the opposing creation would take.)",
-      "might": 1,
-      "vigor": 1,
+      "abilityText": "Unite:\nYour creations to my left and right are in a band with me. When a creation in the band would take damage from normal attacks, you may distribute it among all of its bandmates.\n\nYour tokens get +1 might and +1 vigor.\nI can't be attacked normally.\nAt the start of combat, create a Hand token with 0 might, 0 vigor, and Unite. It has \"The opposing creation is in a band with me and can't be distributed overkill damage.\" (You distribute the damage the opposing creation would take.)",
+      "might": 0,
+      "vigor": 2,
       "artist": null,
       "path": "Multi/Coda Ombramas.png"
     },
