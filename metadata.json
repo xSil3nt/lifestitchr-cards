@@ -4254,7 +4254,7 @@
         "Blood Donor"
       ],
       "keywords": [],
-      "abilityText": "(I can be harvested normally to add <blood><blood>.)\n[Turn me to dust from your grave]: Bury the top card of your corpse deck.\n(This isn't a quick ability.)",
+      "abilityText": "(I can be harvested normally to add <blood><blood>.)\n[Turn me to dust from your grave]: Bury a creation from your hand.\n(This isn't a quick ability.)",
       "might": null,
       "vigor": null,
       "artist": null,
