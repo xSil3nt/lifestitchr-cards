@@ -3457,7 +3457,7 @@
         "Quick"
       ],
       "keywords": [],
-      "abilityText": "If you have 5 life or less, choose one:\n- You heal 3.\nDraw two cards.",
+      "abilityText": "Draw a card.\nIf you have 5 life or less, you heal 3.",
       "might": null,
       "vigor": null,
       "artist": null,
