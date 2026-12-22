@@ -4045,7 +4045,11 @@
       "type": "Creation",
       "rarity": "Peculiar",
       "resources": [
-        "Blood"
+        "Blood",
+        "Heart",
+        "Brain",
+        "Soul",
+        "Eye"
       ],
       "cost": {
         "Blood": 3
