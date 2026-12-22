@@ -549,9 +549,9 @@
       ],
       "keywords": [],
       "abilityText": "When I enter, I deal 3 damage to one of your creations. Overkill damage dealt to that creation is dealt to you.",
-      "might": 3,
-      "vigor": 3,
-      "artist": null,
+      "might": 4,
+      "vigor": 1,
+      "artist": "",
       "path": "Blood/Augur of Wrath.png"
     },
     {
