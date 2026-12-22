@@ -2623,8 +2623,7 @@
         "Eye"
       ],
       "cost": {
-        "Eye": 1,
-        "Blood": 1
+        "Eye": 2
       },
       "subtypes": [
         "Aquatic",
@@ -2635,7 +2634,7 @@
       "abilityText": "While you have 5 or less life, I get +3 might and Vampiric. (When a creation with Vampiric deals damage, you heal by that much if you've lost life this turn.)",
       "might": 0,
       "vigor": 2,
-      "artist": null,
+      "artist": "",
       "path": "Eye/Slumbering Deep.png"
     },
     {
