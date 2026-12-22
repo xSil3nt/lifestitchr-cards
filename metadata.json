@@ -2649,7 +2649,8 @@
         "Eye"
       ],
       "cost": {
-        "Eye": 2
+        "Eye": 1,
+        "Blood": 1
       },
       "subtypes": [
         "Aquatic",
@@ -2659,7 +2660,7 @@
       "abilityText": "When I enter, [pay 1 life], and look at the top five cards of your deck. Put one of them into your hand and turn the rest to dust.",
       "might": 2,
       "vigor": 1,
-      "artist": null,
+      "artist": "",
       "path": "Eye/Sunlight Zone Diviner.png"
     },
     {
