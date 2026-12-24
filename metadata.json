@@ -3843,7 +3843,7 @@
       "keywords": [
         "Frozen"
       ],
-      "abilityText": "Frozen:\nI have no other abilities, traits, nor might.\n[Turn a card from your hand to dust and pay my cost]: Permanently remove Frozen from me.",
+      "abilityText": "Frozen:\nI have no other abilities, traits, nor might.\n[<blood2>, turn a card from your hand to dust]: Permanently remove Frozen from me.",
       "might": 4,
       "vigor": 3,
       "artist": "eg",
