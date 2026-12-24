@@ -2056,10 +2056,10 @@
       "keywords": [
         "Pristine"
       ],
-      "abilityText": "Pristine:\nWhen you harvest me, add one organ from my cost and one organ of any type.\n\nWhen I enter the field or a grave, you may grant a chosen creation +1 might and +1 vigor.\n[<soul>1<blood>1]: Bury me from your hand.",
+      "abilityText": "Pristine:\nWhen you harvest me, add one organ from my cost and one organ of any type.\n\nWhen I enter the field or a grave, you may grant +1 might and +1 vigor to a chosen creation.\n[<soul>1<blood>1]: Bury me from your hand.",
       "might": 2,
       "vigor": 2,
-      "artist": null,
+      "artist": "",
       "path": "Soul/Reverie Agent.png"
     },
     {
