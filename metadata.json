@@ -3432,10 +3432,10 @@
         "Quick"
       ],
       "keywords": [],
-      "abilityText": "[Pay 1 life]:\nGive a chosen creation Vampiric until round end. (When a creation with Vampiric deals damage, you heal by that much if you've lost life this turn.)",
+      "abilityText": "Grant Vampiric to a chosen creation, then that creation attacks another chosen creation. (When a creation with Vampiric deals damage, you heal 1.)",
       "might": null,
       "vigor": null,
-      "artist": null,
+      "artist": "",
       "path": "Multi/Bloodthirst.png"
     },
     {
