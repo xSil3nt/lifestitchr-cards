@@ -3702,10 +3702,10 @@
       "keywords": [
         "Unite"
       ],
-      "abilityText": "Unite:\nYour creations to my left and right are in a band with me. When a creation in the band would take damage from normal attacks, you may distribute it among all of its bandmates.\n\nWhen I or another of your creations would gain might or vigor, until round end, give all other creations in the band an additional point in that stat.",
+      "abilityText": "Unite:\nYour creations to my left and right are in a band with me. When a creation in the band would take damage from normal attacks, you may distribute it among all of its bandmates.\n\nWhen I or another of your creations would be granted or given might or vigor, until round end, give all other creations in the band an additional point in that stat.",
       "might": 1,
       "vigor": 1,
-      "artist": null,
+      "artist": "",
       "path": "Multi/Coda Sterbaro.png"
     },
     {
