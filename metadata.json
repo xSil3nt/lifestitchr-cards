@@ -1479,7 +1479,7 @@
         "Stranger"
       ],
       "keywords": [],
-      "abilityText": "When you play a scheme, [it costs <brain> less to play], and grant me a debt counter.\nWhile you're in debt, the opposing lifestitcher takes no damage from your creations attacking.\n[<blood>1]: Remove a debt counter. This is a quick ability.",
+      "abilityText": "When you play a scheme, [it costs <brain> less to play], and grant a debt counter to yourself.\nAt round start, if you're in debt, I deal 1 damage to you.\n[<blood>1]: Remove a debt counter. This is a quick ability.",
       "might": 0,
       "vigor": 1,
       "artist": "eg",
