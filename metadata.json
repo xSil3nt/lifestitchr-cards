@@ -784,10 +784,10 @@
         "Quick"
       ],
       "keywords": [],
-      "abilityText": "Add <blood><blood>.\nWhile this scheme is dusted, when you play a creation that costs 6 or more, you may play this scheme without paying its cost. Each round, you may play only one card named \"Ichor Tide\" this way.",
+      "abilityText": "Add <blood><blood><blood>. You may only spend this to play creations.\nWhen you play a card that costs 5 or more while this scheme is dusted, you may return this scheme to your hand.",
       "might": null,
       "vigor": null,
-      "artist": null,
+      "artist": "",
       "path": "Blood/Ichor Tide.png"
     },
     {
