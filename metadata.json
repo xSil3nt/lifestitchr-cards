@@ -834,10 +834,10 @@
         "Abomination"
       ],
       "keywords": [],
-      "abilityText": "As I enter, grant me all abilities, traits, might, and vigor of one of your dusted creations without Sui Generis.",
+      "abilityText": "As I enter, grant all abilities, traits, might, and vigor of one of your dusted creations without Sui Generis to me.",
       "might": -2,
       "vigor": -2,
-      "artist": null,
+      "artist": "",
       "path": "Blood/Augur of Envy.png"
     },
     {
