@@ -2941,10 +2941,10 @@
       "keywords": [
         "Sui Generis"
       ],
-      "abilityText": "Sui Generis:\nWhen I enter, reveal your deck, turn all of your cards with the same name as me to dust, then shuffle.\n\nDamage is dealt to me in the form of permanently reducing my vigor.\nWhen you harvest a corpse or play a meticulous scheme, grant me +2 vigor when the current action ends.\n[Deal 2 damage to me]:\nDraw a card, and you heal 1.",
+      "abilityText": "Sui Generis:\nWhen I enter, reveal your deck, turn all of your cards with the same name as me to dust, then shuffle.\n\nDamage is dealt to me in the form of permanently reducing my vigor.\nWhen you harvest a corpse or play a meticulous scheme, grant +2 vigor to me when the current action ends.\n[Deal 2 damage to me]:\nYou heal 1 and draw a card.",
       "might": 1,
       "vigor": 4,
-      "artist": null,
+      "artist": "",
       "path": "Multi/Ego Vitaleum.png"
     },
     {
