@@ -3184,10 +3184,10 @@
         "Quick"
       ],
       "keywords": [],
-      "abilityText": "Until round end, give a chosen creation Ephemeral and \"I can't attack this round. When I turn to dust, return me to your hand.\" (Creations with Ephemeral turn to dust at round end. If a creation with Ephemeral dies, it turns to dust.)",
+      "abilityText": "Grant Ephemeral and \"I can't attack. When I leave the field, return me to your hand\" to a chosen creation. If you own that creation, draw a card and add <soul><eye>.",
       "might": null,
       "vigor": null,
-      "artist": null,
+      "artist": "",
       "path": "Multi/Ghost.png"
     },
     {
