@@ -3644,7 +3644,7 @@
         "Quick"
       ],
       "keywords": [],
-      "abilityText": "Until round end, give a chosen creation Unite and +2 vigor. (Your creations to the left and right of creations with Unite are in a band with them. When a creation in the band would take damage from normal attacks, you may distribute it among all of its bandmates.)",
+      "abilityText": "Grant Unite to a chosen creation, then give it +2 vigor until round end. (Your creations to the left and right of creations with Unite are in a band with them. When a creation in the band would take damage from normal attacks, you may distribute it among all of its bandmates.)",
       "might": null,
       "vigor": null,
       "artist": null,
