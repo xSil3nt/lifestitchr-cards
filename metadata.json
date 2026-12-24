@@ -3922,10 +3922,10 @@
         "Automaton"
       ],
       "keywords": [],
-      "abilityText": "At round start, grant Frozen to the creation in the opposing lane, then I move 1 lane in either direction. (Creations with Frozen have no other abilities, traits, nor might, and have \"[Turn a card from your hand to dust and pay my cost]: Permanently remove Frozen from me.\")\nWhen a creation loses frozen, you heal 1 and I move to oppose it.",
-      "might": 2,
+      "abilityText": "When I enter, grant Frozen to the opposing creation. (Creations with Frozen have no other abilities, traits, nor might, and have \"[<blood>2, turn a card from your hand to dust]: Permanently remove Frozen from me.\")\nWhen a trait or one of your card effects causes one or more of the opposing lifestitcher's cards to turn to dust, draw a card.",
+      "might": 0,
       "vigor": 5,
-      "artist": null,
+      "artist": "",
       "path": "Multi/Enforcer of Eternity.png"
     },
     {
