@@ -3292,10 +3292,10 @@
       "keywords": [
         "Shifty"
       ],
-      "abilityText": "Shifty:\nAt the start of combat, you may move me by 1 lane in either direction.\n\nWhen one of your creations or an opposing creation leaves the field, if I'm in a support lane, grant me +1 might and +1 vigor.\nWhen I enter, [bury a creation from your field], and draw a card.",
+      "abilityText": "Shifty:\nAt the start of combat, you may move me by 1 lane in either direction.\n\nWhen one of your creations or an opposing creation leaves the field, if I'm in a support lane, grant +1 might and +1 vigor to me.\nWhen I enter, [bury a creation from your field], and draw a card.",
       "might": 0,
       "vigor": 2,
-      "artist": null,
+      "artist": "",
       "path": "Multi/Bottom of the Barrel.png"
     },
     {
