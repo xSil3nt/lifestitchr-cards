@@ -1778,10 +1778,10 @@
         "Meticulous"
       ],
       "keywords": [],
-      "abilityText": "Draw a card for every 4 of your nontoken dusted cards, then put one card from your hand on the bottom of your deck.",
+      "abilityText": "Return up to two of your dusted schemes to your hand.",
       "might": null,
       "vigor": null,
-      "artist": null,
+      "artist": "",
       "path": "Brain/Scour the Archives.png"
     },
     {
