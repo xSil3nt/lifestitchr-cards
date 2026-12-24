@@ -2631,9 +2631,9 @@
         "Witness"
       ],
       "keywords": [],
-      "abilityText": "While you have 5 or less life, I get +3 might and Vampiric. (When a creation with Vampiric deals damage, you heal by that much if you've lost life this turn.)",
+      "abilityText": "While you have 5 or less life, I get +3 might and Vampiric. (When a creation with Vampiric deals damage, you heal 1.)",
       "might": 0,
-      "vigor": 2,
+      "vigor": 3,
       "artist": "",
       "path": "Eye/Slumbering Deep.png"
     },
