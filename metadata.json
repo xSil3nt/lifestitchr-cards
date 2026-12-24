@@ -3349,10 +3349,10 @@
       "keywords": [
         "Ephemeral"
       ],
-      "abilityText": "Ephemeral:\nI turn to dust at round end.\nWhen I die, I turn to dust.\n\nWhen I enter or leave the field, reveal the top card of your deck. If it's a creation that costs 6 or less, you may put it onto an open lane and grant it Ephemeral. If you don't, you may draw it.",
+      "abilityText": "Ephemeral:\nI turn to dust at round end.\nWhen I die, I turn to dust.\n\nWhen I enter or leave the field, reveal the top card of your deck. If it's a creation that costs 6 or less, you may put it onto an open lane and grant Ephemeral to it. If you don't, you may draw it.",
       "might": 3,
       "vigor": 1,
-      "artist": null,
+      "artist": "",
       "path": "Multi/Master of Ceremonies.png"
     },
     {
