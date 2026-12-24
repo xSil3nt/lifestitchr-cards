@@ -3319,7 +3319,7 @@
         "Cultist"
       ],
       "keywords": [],
-      "abilityText": "[Bury a creation from your field]:\nCreate a Puppet token with 1 might and 1 vigor. Then, if the buried creation had Ephemeral, grant all of your tokens +1 might and +1 vigor. This is a quick ability. Use only once each round.",
+      "abilityText": "[Bury a creation from your field]:\nCreate a Puppet token with 1 might and 1 vigor. Then, if the buried creation had Ephemeral, grant +1 might and +1 vigor to all of your tokens. This is a quick ability. Use only once each round.",
       "might": 2,
       "vigor": 2,
       "artist": "zeekubeeku",
