@@ -3508,10 +3508,10 @@
         "Meticulous"
       ],
       "keywords": [],
-      "abilityText": "Choose two creations owned by different lifestitchers, then start an additional combat phase, except only the chosen creations attack each other's lanes. If you have 5 life or less, your creation gets Vampiric for that combat.",
+      "abilityText": "Choose two creations owned by different lifestitchers, then start an additional combat phase, except only the chosen creations attack each other's lanes. If you have 5 life or less, your creation gets Vampiric until round end.",
       "might": null,
       "vigor": null,
-      "artist": null,
+      "artist": "",
       "path": "Multi/Duel at the Shoreline.png"
     },
     {
