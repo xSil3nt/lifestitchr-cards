@@ -738,10 +738,10 @@
         "Quick"
       ],
       "keywords": [],
-      "abilityText": "[Reveal a creation from your hand that costs 6 or more, or choose one of your creations that costs 6 or more]:\nA chosen creation can't attack until round end. Add <blood><blood><blood>.",
+      "abilityText": "[Reveal a creation from your hand that costs 5 or more, or choose one of your creations that costs 5 or more]:\nA chosen creation can't attack until round end. Add <blood><blood><blood>.",
       "might": null,
       "vigor": null,
-      "artist": null,
+      "artist": "",
       "path": "Blood/Intimidate.png"
     },
     {
