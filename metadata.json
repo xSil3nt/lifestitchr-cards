@@ -4030,7 +4030,7 @@
         "Neurotic Strength",
         "Sui Generis"
       ],
-      "abilityText": "Neurotic Strength; Sui Generis:\nWhen I enter, reveal your deck, turn all of your cards with the same name as me to dust, then shuffle.\n\nI can only be played to support lanes.\n[Turn a card from your hand to dust]: Choose a dusted scheme. If that scheme's cost is less than or equal to my might, plot that scheme. It has \"[<blood>2]: Play this scheme without paying its cost.\"",
+      "abilityText": "Neurotic Strength; Sui Generis:\nWhen I enter, reveal your deck, turn all of your cards with the same name as me to dust, then shuffle.\n\nI can only be played to support lanes.\nWhen I enter, return one of your dusted schemes to your hand.\n[<blood>0]: You may choose not to pay the cost for the next scheme you play if its cost is less than or equal to my might. Use only once each round.",
       "might": 0,
       "vigor": 4,
       "artist": "zeekubeeku",
