@@ -3023,7 +3023,7 @@
         "Quick"
       ],
       "keywords": [],
-      "abilityText": "You may play a card from your hand as though it had Blink. It costs <brain><soul> less to play this way.\n(Creations and schemes with Blink can be played as though they were quick schemes.)",
+      "abilityText": "You may play a card from your hand as though it had Blink. It costs <brain><soul> less to play this way.\nDraw a card.\n(Creations and schemes with Blink can be played as though they were quick schemes.)",
       "might": null,
       "vigor": null,
       "artist": null,
