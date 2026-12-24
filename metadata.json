@@ -1334,10 +1334,10 @@
       "keywords": [
         "Guardian"
       ],
-      "abilityText": "Guardian:\nI can't die until round end. When I die, you don't take overkill damage.\n\nWhen one of your creations would take damage during combat, I take that damage instead. (This isn't optional.)\n[<heart>1<blood>1 while I'm in a grave]: Put me onto the field and grant me Ephemeral.",
+      "abilityText": "Guardian:\nI can't die until round end. When I die, you don't take overkill damage.\n\nWhen one of your creations would take damage during combat, I take that damage instead. (This isn't optional.)\n[<heart>1<blood>1 while I'm in a grave]: Put me onto the field and grant Ephemeral to me.",
       "might": 0,
       "vigor": 1,
-      "artist": null,
+      "artist": "",
       "path": "Heart/Forlorn Grandmother.png"
     },
     {
