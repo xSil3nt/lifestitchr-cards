@@ -346,10 +346,10 @@
         "Quick"
       ],
       "keywords": [],
-      "abilityText": "Until round end, give a chosen creation Colossal, then if it costs 4 or more, give it +4 vigor and add <blood>. (When another creation with Colossal enters your field, bury the chosen creation. When you would take damage, the creation with Colossal takes that damage instead.)",
+      "abilityText": "Until round end, give a chosen creation Colossal, then if it costs 5 or more, give it +4 vigor and add <blood>. (When another creation with Colossal enters your field, bury the chosen creation. When you would take damage, the creation with Colossal takes that damage instead.)",
       "might": null,
       "vigor": null,
-      "artist": null,
+      "artist": "",
       "path": "Blood/Growth.png"
     },
     {
