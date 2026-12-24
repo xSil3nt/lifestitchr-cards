@@ -3407,9 +3407,9 @@
       "keywords": [
         "Vampiric"
       ],
-      "abilityText": "Vampiric:\nWhen I deal damage, you heal by that much if you've lost life this round.",
+      "abilityText": "Vampiric:\nWhen I deal damage, you heal 1.",
       "might": 3,
-      "vigor": 3,
+      "vigor": 4,
       "artist": "uwais",
       "path": "Multi/Coral Mother.png"
     },
