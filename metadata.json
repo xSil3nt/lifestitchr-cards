@@ -715,10 +715,10 @@
         "Cultist"
       ],
       "keywords": [],
-      "abilityText": "When you would play a creation onto my lane, if it costs 6 or more, it costs <blood>3 less to play.",
+      "abilityText": "When you would play a creation onto my lane, if it costs 5 or more, it costs <blood>3 less to play.",
       "might": 1,
       "vigor": 2,
-      "artist": null,
+      "artist": "",
       "path": "Blood/Ichorvalve Charger.png"
     },
     {
