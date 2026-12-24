@@ -469,10 +469,10 @@
         "Colossal",
         "Sui Generis"
       ],
-      "abilityText": "Colossal; Sui Generis:\nWhen I enter, reveal your deck, turn all of your cards with the same name as me to dust, then shuffle.\n\nAs I enter, two chosen lifestitchers reveal the top five cards of their deck. Grant me all abilities and traits of one chosen card from each lifestitcher revealed this way. Then each lifestitcher shuffles.",
+      "abilityText": "Colossal; Sui Generis:\nWhen I enter, reveal your deck, turn all of your cards with the same name as me to dust, then shuffle.\n\nAs I enter, two chosen lifestitchers reveal the top five cards of their deck. Grant all abilities and traits of one chosen card from each lifestitcher revealed this way to me. Then each lifestitcher shuffles.",
       "might": 3,
       "vigor": 3,
-      "artist": null,
+      "artist": "",
       "path": "Blood/Goderek, Ersatz Titan.png"
     },
     {
