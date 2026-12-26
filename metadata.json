@@ -1235,11 +1235,13 @@
         "Aquatic",
         "Beast"
       ],
-      "keywords": [],
-      "abilityText": "When I attack, you heal 1.",
+      "keywords": [
+        "Vampiric"
+      ],
+      "abilityText": "Vampiric:\nWhen I deal damage, you heal 1.\n\nWhile you have 5 life or less, I get -1 might and another instance of Vampiric. (Each instance triggers separately.)",
       "might": 2,
       "vigor": 3,
-      "artist": null,
+      "artist": "",
       "path": "Heart/Red Garra.png"
     },
     {
