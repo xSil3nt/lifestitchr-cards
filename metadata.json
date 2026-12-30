@@ -395,7 +395,7 @@
       "abilityText": "Add <blood><blood><blood><blood>. Until round end, you can't play schemes.",
       "might": null,
       "vigor": null,
-      "artist": null,
+      "artist": "DISCLAiR",
       "path": "Blood/Ichor Concentrate.png"
     },
     {
@@ -2916,7 +2916,7 @@
       "abilityText": "All creations deal damage to themselves equal to their might.",
       "might": null,
       "vigor": null,
-      "artist": "uwais + eg >",
+      "artist": "uwais + eg :>",
       "path": "Multi/Mass Retribution.png"
     },
     {
@@ -3056,7 +3056,7 @@
       "abilityText": "At round end, I deal 3 damage to the opposing lane. (I can damage an empty lane, and I can damage support lanes.)",
       "might": 0,
       "vigor": 3,
-      "artist": "eg",
+      "artist": "eg :>",
       "path": "Multi/Gamma Stingray.png"
     },
     {
@@ -3267,7 +3267,7 @@
       "abilityText": "At the end of combat, [bury a creation from your field], and draw a card. Then, if that creation had Ephemeral, you may return it to your hand.",
       "might": 1,
       "vigor": 1,
-      "artist": "eg",
+      "artist": "eg :>",
       "path": "Multi/Motley Troupe Juggler.png"
     },
     {
@@ -3488,7 +3488,7 @@
       "abilityText": "When you lose life due to a card effect, I attack a chosen creation for 1 damage.\n[Pay 1 life]:Give me Lord until round end. Use only once each round. (Creations to the left and right of creations with Lord get +1 might and +1 vigor.)",
       "might": 0,
       "vigor": 1,
-      "artist": "eg",
+      "artist": "eg :>",
       "path": "Multi/Idol of the Red Tide.png"
     },
     {
@@ -3761,7 +3761,7 @@
       "abilityText": "Add <blood>. Plot this scheme.\nAt the start of combat, if this scheme is plotted, [turn it to dust], and choose two of your creations. Until round end, they're in a band, their might and vigor are equal to their total might and vigor divided by two, and they have \"Whenever I'm chosen by a scheme or ability, the other creation is also chosen by a copy of that effect.\"",
       "might": null,
       "vigor": null,
-      "artist": "eg",
+      "artist": "eg :>",
       "path": "Multi/Dance as One.png"
     },
     {
@@ -3820,7 +3820,7 @@
       "abilityText": "Unite; Sui Generis:\nWhen I enter, reveal your deck, turn all of your cards with the same name as me to dust, then shuffle.\n\nI cost <blood>1 less for each of your creations. Creations to my left and right have Unite. At the start of combat, you may set each of your creations' might to the total might among your creations, divided by the total number of your frontline creations, rounded up.",
       "might": 4,
       "vigor": 4,
-      "artist": null,
+      "artist": "aloeveraeater",
       "path": "Multi/The Grand Orchestra.png"
     },
     {
@@ -3848,7 +3848,7 @@
       "abilityText": "Frozen:\nI have no other abilities, traits, nor might.\n[<blood>2, turn a card from your hand to dust]: Permanently remove Frozen from me.",
       "might": 4,
       "vigor": 3,
-      "artist": "eg",
+      "artist": "eg :>",
       "path": "Multi/Terror in the Ice.png"
     },
     {
@@ -4199,7 +4199,7 @@
       "abilityText": "",
       "might": null,
       "vigor": null,
-      "artist": "eg",
+      "artist": "eg :>",
       "path": "Resource/Common/Deceased Intellectual.png"
     },
     {
