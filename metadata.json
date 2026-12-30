@@ -1436,7 +1436,7 @@
       "abilityText": "Plot this scheme. (In a grave or lane.)\nAt the start of combat, if this scheme is plotted, [turn it to dust], and create a Barrier token with 0 might, 1 vigor, and Guardian on each open frontline lane.",
       "might": null,
       "vigor": null,
-      "artist": "eg",
+      "artist": "eg :>",
       "path": "Brain/Defense Systems.png"
     },
     {
