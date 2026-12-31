@@ -1303,17 +1303,17 @@
       ],
       "cost": {
         "Heart": 1,
-        "Blood": 5
+        "Blood": 6
       },
       "subtypes": [
         "Insectile",
         "Beast"
       ],
       "keywords": [],
-      "abilityText": "I cost <blood>2 less for each corpse you've harvested this round.",
+      "abilityText": "I cost <blood>2 less for each corpse you've harvested this round.\nI can only enter the same lane as another of your creations.",
       "might": 3,
       "vigor": 3,
-      "artist": null,
+      "artist": "",
       "path": "Heart/Giant Maggot.png"
     },
     {
