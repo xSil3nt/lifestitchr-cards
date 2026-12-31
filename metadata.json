@@ -3817,8 +3817,8 @@
         "Unite",
         "Sui Generis"
       ],
-      "abilityText": "Unite; Sui Generis:\nWhen I enter, reveal your deck, turn all of your cards with the same name as me to dust, then shuffle.\n\nI cost <blood>1 less for each of your creations. Creations to my left and right have Unite. At the start of combat, you may set each of your creations' might to the total might among your creations, divided by the total number of your frontline creations, rounded up.",
-      "might": 4,
+      "abilityText": "Unite; Sui Generis:\nWhen I enter, reveal your deck, turn all of your cards with the same name as me to dust, then shuffle.\n\nI cost <blood>1 less for each of your creations. Creations to my left and right have Unite. At the start of combat, until round end, you may set each of your creations' might to the total might among your creations, divided by the total number of your frontline creations, rounded up.",
+      "might": 2,
       "vigor": 4,
       "artist": "aloeveraeater",
       "path": "Multi/The Grand Orchestra.png"
