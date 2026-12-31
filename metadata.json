@@ -694,8 +694,8 @@
       ],
       "abilityText": "Sidewinder:\nWhen I attack normally, I attack either the opposing lane to my left or my right. I can attack while in a support lane and I can only attack frontline lanes.\n\nWhen I attack normally, draw a card, then bury a creation from your hand or turn a card from your hand to dust.",
       "might": 3,
-      "vigor": 4,
-      "artist": null,
+      "vigor": 3,
+      "artist": "",
       "path": "Blood/Siege Engine.png"
     },
     {
