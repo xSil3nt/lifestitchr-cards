@@ -2561,7 +2561,7 @@
       "abilityText": "At round start, if I'm in a support lane, add <eye> for each trait I have. This ability counts as a trait.",
       "might": 0,
       "vigor": 1,
-      "artist": null,
+      "artist": "Fail Gene",
       "path": "Eye/Aura Familiar.png"
     },
     {
