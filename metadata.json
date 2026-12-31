@@ -2752,10 +2752,10 @@
         "Witness"
       ],
       "keywords": [],
-      "abilityText": "While you have 12 or more nontoken dusted cards, I get Double Vision. (The normal attack of a creation with Double Vision instead attacks each opposing lane to the left and right of it.)",
+      "abilityText": "While you have 16 or more nontoken dusted cards, I get +1 might and Double Vision. (The normal attack of a creation with Double Vision instead attacks each opposing lane to the left and right of it.)",
       "might": 2,
       "vigor": 4,
-      "artist": null,
+      "artist": "",
       "path": "Eye/Mad Chronicler.png"
     },
     {
