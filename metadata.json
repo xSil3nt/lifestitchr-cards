@@ -964,26 +964,26 @@
       "name": "Sky Tyrant",
       "id": "CS01-002/300 EN",
       "deck": "main",
-      "group": "Heart",
+      "group": "Eye",
       "type": "Creation",
       "rarity": "Peculiar",
       "resources": [
-        "Heart"
+        "Eye"
       ],
       "cost": {
-        "Heart": 2,
-        "Blood": 1
+        "Blood": 1,
+        "Eye": 2
       },
       "subtypes": [
         "Avian",
-        "Beast"
+        "Witness"
       ],
       "keywords": [
         "Soaring",
         "Cadaverous Strength"
       ],
-      "abilityText": "Soaring:\nWhen I attack normally, [halve my might rounded down until round end], and I deal that much damage directly to the defending lifestitcher.\n\nCadaverous Strength:\nI get +1 might for every 2 might of the corpse in the grave behind me.",
-      "might": 2,
+      "abilityText": "Soaring:\nWhen I attack normally, [halve my might rounded down until round end], and I deal that much damage directly to the defending lifestitcher.\n\nCadaverous Strength:\nI get the might of the corpse in the grave behind me.",
+      "might": 0,
       "vigor": 3,
       "artist": "YL0W",
       "path": "Heart/Sky Tyrant.png"
