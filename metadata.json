@@ -3087,7 +3087,7 @@
       "path": "Multi/Hyperion Surgemaster.png"
     },
     {
-      "name": "Terra Sunder",
+      "name": "All According to Plan",
       "id": "CS01-103/300 EN",
       "deck": "main",
       "group": "Multi",
@@ -3109,8 +3109,8 @@
       "abilityText": "Up to one chosen lane becomes a support lane for the rest of the game. Then, up to one chosen lane becomes a frontline lane for the rest of the game. (The connected opposing lanes are also affected this way. Creations in support lanes can't attack or be attacked in combat.)",
       "might": null,
       "vigor": null,
-      "artist": null,
-      "path": "Multi/Terra Sunder.png"
+      "artist": "eg :>",
+      "path": "Multi/All According to Plan.png"
     },
     {
       "name": "Doctors Daz & Vykk",
