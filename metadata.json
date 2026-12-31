@@ -2468,23 +2468,23 @@
       "name": "The Myriad",
       "id": "CS01-002/300 EN",
       "deck": "main",
-      "group": "Eye",
+      "group": "Heart",
       "type": "Creation",
       "rarity": "Peculiar",
       "resources": [
-        "Eye"
+        "Heart"
       ],
       "cost": {
-        "Eye": 2,
-        "Blood": 1
+        "Blood": 1,
+        "Heart": 2
       },
       "subtypes": [
-        "Witness"
+        "Beast"
       ],
       "keywords": [
-        "Aberrant Strength"
+        "Manifold Strength"
       ],
-      "abilityText": "Aberrant Strength: I get +1 might for every 2 cards on all fields and in all graves.",
+      "abilityText": "Manifold Strength: I get +1 might for every 2 cards on all fields and in all graves.",
       "might": 0,
       "vigor": 3,
       "artist": "greed",
