@@ -635,7 +635,7 @@
         "Blood"
       ],
       "cost": {
-        "Blood": 4
+        "Blood": 3
       },
       "subtypes": [
         "Automaton"
@@ -643,7 +643,7 @@
       "keywords": [],
       "abilityText": "When I enter or leave the field, bury the top card of your corpse deck.",
       "might": 1,
-      "vigor": 3,
+      "vigor": 1,
       "artist": "eg :>",
       "path": "Blood/Stitcher's Puppet.png"
     },
